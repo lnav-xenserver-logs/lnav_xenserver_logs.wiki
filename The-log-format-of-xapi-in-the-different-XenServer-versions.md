@@ -1,5 +1,5 @@
 The function formatting the log messages of xapi in the different XenServer releases:
-* in XS Dundee, xapi has moved to the new `Debug` module in xcp-idl: [xenserver/xen-api@ ab4a34f](https://github.com/xenserver/xen-api/commit/ab4a34fad5379381ec4e72375effd35413768ddd). From Dundee up to the newest development version of XS (Inverness), the [`format`
+* in XS Dundee, xapi has moved to the new `Debug` module in xcp-idl: [xenserver/xen-api@ ab4a34f](https://github.com/xenserver/xen-api/commit/ab4a34fad5379381ec4e72375effd35413768ddd) & [xapi-project/xen-api-libs-transitional @113e1a3](https://github.com/xapi-project/xen-api-libs-transitional/commit/113e1a3395497aec788be2c7146b0e8593a098d1). From Dundee up to the newest development version of XS (Inverness), the [`format`
 function](https://github.com/xapi-project/xcp-idl/blob/master/lib/debug.ml#L110),
 found in the `lib` directory of the [xcp-idl
 repository](https://github.com/xapi-project/xcp-idl) is responsible for formatting log messages. The formatting of the log messages has not changed since Dundee.
